@@ -1,0 +1,35 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+
+# Database
+sqlalchemy==2.0.42
+alembic==1.16.4
+psycopg2-binary==2.9.10
+
+# Validation & Settings
+pydantic==2.11.7
+pydantic-settings==2.10.1
+email-validator==2.2.0
+
+# Authentication
+python-jose[cryptography]==3.5.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+
+# File Uploads
+python-multipart==0.0.20
+
+# Scheduler
+apscheduler==3.10.4
+
+# Date & Time
+python-dateutil==2.9.0.post0
+pytz==2025.2
+
+# Testing
+pytest==8.4.1
+pytest-asyncio==1.1.0
+httpx==0.28.1
+
+# Development / Seed Data
+faker==37.5.3
